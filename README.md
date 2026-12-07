@@ -13,7 +13,7 @@
 - 🎣 Building **[Jom Mancing](https://jommancing.com)**, a Malaysian fishing app with a pond directory, map, catch log and an AI fishing assistant (now in beta)
 - 🎬 Managing a team of 9 at **Azmi Productions**, where I hand out projects, keep delivery on track and bring in clients
 - ☁️ Vice Lead at **AWS Student Builder Group IIUM**
-- 🌐 Community Team at **GDGoC IIUM**
+- 🌐 Lead Marketing Team at **GDGoC IIUM**
 - 🎓 Studying for a Bachelor of Computer Science at the International Islamic University Malaysia
 
 ### 🧭 Projects
